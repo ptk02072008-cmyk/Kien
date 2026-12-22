@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu bản thân - Phạm Trung Kiên</title>
+    <style>
+        * { box-sizing: border-box; font-family: Arial, sans-serif; }
+        body { margin: 0; background: #f4f6f9; color: #333; }
+        .container { max-width: 850px; margin: 20px auto; background: #fff; padding: 25px; border-radius: 8px; }
+        header { text-align: center; border-bottom: 2px solid #003366; padding-bottom: 15px; }
+        header img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 3px solid #003366; }
+        h1, h2 { color: #003366; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background: #003366; color: #fff; }
+        form { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+        input, textarea { padding: 10px; border: 1px solid #ccc; border-radius: 4px; width: 100%; }
+        button { background: #003366; color: #fff; border: none; padding: 10px; border-radius: 4px; }
+        @media (max-width: 600px) {
+            .container { margin: 10px; padding: 15px; }
+            th, td { font-size: 14px; padding: 8px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="avatar.jpg" alt="Ảnh đại diện Phạm Trung Kiên">
+            <h1>Phạm Trung Kiên</h1>
+            <p>CNTT2-K67 | 261221577 | Khoa CNTT - UTC</p>
+        </header>
+        <h2>Giới thiệu</h2>
+        <p>Sinh viên năm nhất ngành CNTT tại ĐH Giao thông Vận tải.</p>
+        <h2>Kỹ năng</h2>
+        <ul>
+            <li>C/C++, Python, HTML5, CSS3</li>
+            <li>Cisco Packet Tracer, Git, GitHub, VS Code</li>
+        </ul>
+        <h2>Kế hoạch học tập</h2>
+        <table>
+            <tr><th>Giai đoạn</th><th>Mục tiêu</th></tr>
+            <tr><td>Năm 1</td><td>Thuật toán, lập trình cơ bản, nền tảng CNTT</td></tr>
+            <tr><td>Năm 2 - 4</td><td>Web, CSDL, mạng máy tính, thực tập</td></tr>
+        </table>
+        <h2>Liên hệ</h2>
+        <form>
+            <input type="text" placeholder="Họ tên" required>
+            <input type="email" placeholder="Email" required>
+            <textarea rows="4" placeholder="Nội dung..." required></textarea>
+            <button type="submit">Gửi</button>
+        </form>
+    </div>
+</body>
+</html>
